@@ -15,7 +15,7 @@ Find all my contacts at [deluisa.bio/massimo](https://deluisa.bio/massimo).
 * [Expo Apple Sign-In](https://exsi.smartsquad.io), open-source Sign in with Apple for Expo SDK 58 on Modules 2.0, one API for iOS, Android and web, Supabase ready
 * [Inksquad](https://inksquad.com), People on the web and Artist on iPad
 * [Kizuna Sync](https://kizunasync.com), offline-first sync for Supabase, now in alpha
-* [KizunaSearch](https://search.kizunasync.com), typo-tolerant search inside Supabase on PGroonga, no separate search server or sync pipeline, now in alpha
+* [Kizuna Search](https://search.kizunasync.com), typo-tolerant search inside Supabase on PGroonga, no separate search server or sync pipeline, now in alpha
 * [openbio.page](https://openbio.page), free open-source white-label link-in-bio you host yourself
 * [isready.ai](https://isready.ai), an open-source audit of whether AI can actually read a site
 * [sidus.tools](https://sidus.tools), open-source space engineering tools in SI
