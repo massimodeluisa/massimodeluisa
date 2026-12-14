@@ -37,6 +37,7 @@ Find all my contacts at [deluisa.bio/massimo](https://deluisa.bio/massimo).
 ## Writing
 
 <!-- writing:start -->
+* [KizunaSearch: typo-tolerant search inside Supabase](https://deluisa.me/blog/2026-12-12-kizunasearch), December 12, 2026
 * [Open Bio Page: a links page on your own domain](https://deluisa.me/blog/2026-10-07-open-bio-page), October 7, 2026
 * [How I cracked Firecrawl Cheat Code](https://deluisa.me/blog/2026-09-10-firecrawl-cheat-code), September 10, 2026
 * [Images in motion: a mosaic that scrolls on CSS](https://deluisa.me/blog/2026-09-04-images-in-motion), September 4, 2026
